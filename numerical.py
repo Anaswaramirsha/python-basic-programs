@@ -1,0 +1,19 @@
+print("anaswara")
+print("mirsha")
+#integers,floatin point numbers,complex numbers
+x=10
+y=5.2
+z=4+2j
+print(x,y,z)
+print(type(x))
+print(type(y))
+print(type(z))
+a=float(x)
+print(a)
+print(type(a))
+b=complex(y)
+print(b)
+print(type(b))
+c=complex(x)
+print(c)
+print(type(c))
